@@ -1,0 +1,544 @@
+
+.service-history-page {
+  width: 100%;
+  max-width: 1250px;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 30px;
+  box-sizing: border-box;
+  background: #f3f6fb;
+  color: #172b4d;
+  border-radius: 16px;
+}
+
+.service-history-page * {
+  box-sizing: border-box;
+}
+
+/* PAGE HEADER */
+
+.service-history-page .service-history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 34px;
+  margin-bottom: 28px;
+  background: linear-gradient(120deg, #14243e, #263f63);
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 8px 20px rgba(20, 43, 77, 0.13);
+}
+
+.service-history-page .service-history-header h1 {
+  margin: 9px 0;
+  color: white;
+  font-size: 29px;
+  font-weight: 750;
+}
+
+.service-history-page .service-history-header p {
+  margin: 0;
+  color: #d5e0ef;
+  font-size: 14px;
+}
+
+.service-history-page .service-history-eyebrow {
+  color: #c3d5ee;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* SUMMARY */
+
+.service-history-page .service-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.service-history-page .summary-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 120px;
+  padding: 24px;
+  border-radius: 14px;
+  color: white;
+  box-shadow: 0 6px 17px rgba(23, 43, 77, 0.10);
+}
+
+.service-history-page .total-services-card {
+  background: linear-gradient(120deg, #172f52, #294a75);
+}
+
+.service-history-page .last-service-card {
+  background: linear-gradient(120deg, #294a75, #426b9d);
+}
+
+.service-history-page .summary-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.13);
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.service-history-page .summary-card span {
+  display: block;
+  margin-bottom: 8px;
+  color: #dce7f3;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.service-history-page .summary-card h2 {
+  margin: 0;
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+/* RECORDS SECTION */
+
+.service-history-page .service-records-section {
+  padding: 26px;
+  border: 1px solid #e0e7f0;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(23, 43, 77, 0.045);
+}
+
+.service-history-page .service-records-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.service-history-page .service-records-header h2 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.service-history-page .service-records-header > span {
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: #eaf0f8;
+  color: #315b8c;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.service-history-page .service-record-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.service-history-page .service-record-card {
+  position: relative;
+  padding: 22px 24px;
+  border: 1px solid #dfe7f0;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 3px 10px rgba(23, 43, 77, 0.035);
+  transition: 0.2s ease;
+}
+
+.service-history-page .service-record-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  border-radius: 13px 0 0 13px;
+  background: #315b8c;
+}
+
+.service-history-page .service-record-card:hover {
+  border-color: #aebfd4;
+  box-shadow: 0 7px 17px rgba(23, 43, 77, 0.09);
+  transform: translateY(-2px);
+}
+
+.service-history-page .service-record-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.service-history-page .service-record-info {
+  padding-left: 5px;
+}
+
+.service-history-page .service-record-date {
+  display: block;
+  margin-bottom: 8px;
+  color: #71839a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.service-history-page .service-record-info h3 {
+  margin: 0 0 9px;
+  color: #172b4d;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.service-history-page .service-record-description {
+  margin: 0 0 7px;
+  color: #50647e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.service-history-page .service-record-odometer {
+  margin: 0;
+  color: #8492a5;
+  font-size: 12px;
+}
+
+.service-history-page .service-status {
+  display: inline-block;
+  padding: 7px 13px;
+  border: 1px solid #d4e0ef;
+  border-radius: 20px;
+  background: #eaf0f8;
+  color: #315b8c;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.service-history-page .service-record-bottom {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 19px;
+  padding-top: 15px;
+  border-top: 1px solid #edf0f5;
+}
+
+.service-history-page .view-details-button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 7px;
+  background: #1d426e;
+  color: white;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.service-history-page .view-details-button:hover {
+  background: #3478d4;
+}
+
+/* DETAIL HEADER */
+
+.service-history-page .service-detail-header {
+  margin-bottom: 22px;
+}
+
+.service-history-page .back-button {
+  margin-bottom: 20px;
+  padding: 9px 15px;
+  border: 1px solid #d4deea;
+  border-radius: 8px;
+  background: white;
+  color: #244b78;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.service-history-page .back-button:hover {
+  background: #172b4d;
+  color: white;
+}
+
+.service-history-page .service-detail-header h1 {
+  margin: 0 0 7px;
+  color: #172b4d;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.service-history-page .service-detail-header p {
+  margin: 0;
+  color: #78889d;
+  font-size: 13px;
+}
+
+/* DETAIL BANNER */
+
+.service-history-page .service-detail-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 23px;
+  padding: 25px 29px;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #14243e, #263f63);
+  color: white;
+  box-shadow: 0 6px 17px rgba(23, 43, 77, 0.11);
+}
+
+.service-history-page .service-detail-label {
+  color: #c3d5ee;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.service-history-page .service-detail-banner h2 {
+  margin: 8px 0 5px;
+  color: white;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.service-history-page .service-detail-banner p {
+  margin: 0;
+  color: #dce7f3;
+  font-size: 13px;
+}
+
+.service-history-page .service-detail-banner .service-status {
+  background: rgba(255, 255, 255, 0.12);
+  color: #e5edf8;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* DETAIL SECTIONS */
+
+.service-history-page .detail-section {
+  margin-bottom: 23px;
+  padding: 24px;
+  border: 1px solid #e0e7f0;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(23, 43, 77, 0.04);
+}
+
+.service-history-page .detail-section-heading {
+  margin-bottom: 20px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #e5ebf3;
+}
+
+.service-history-page .detail-section-heading h2 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* VEHICLE INFORMATION */
+
+.service-history-page .vehicle-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.service-history-page .vehicle-info-item {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #e0e8f2;
+  border-radius: 10px;
+  background: #f6f8fc;
+  transition: 0.2s ease;
+}
+
+.service-history-page .vehicle-info-item:hover {
+  background: #edf3fa;
+  border-color: #b8cbe0;
+}
+
+.service-history-page .vehicle-info-item span {
+  display: block;
+  margin-bottom: 8px;
+  color: #75869b;
+  font-size: 10px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.service-history-page .vehicle-info-item strong {
+  display: block;
+  overflow-wrap: anywhere;
+  color: #1d385d;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* TABLES */
+
+.service-history-page .service-table-section {
+  margin-bottom: 22px;
+  padding: 18px;
+  border: 1px solid #e0e7f0;
+  border-radius: 11px;
+  background: #fbfcfe;
+}
+
+.service-history-page .service-table-section h3 {
+  margin: 0 0 14px;
+  color: #244b78;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.service-history-page .table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e0e7f0;
+  border-radius: 9px;
+}
+
+.service-history-page .service-detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.service-history-page .service-detail-table th {
+  padding: 14px 16px;
+  background: #1b365b;
+  color: white;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.service-history-page .service-detail-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid #edf0f5;
+  color: #4b6079;
+  font-size: 12px;
+}
+
+.service-history-page .service-detail-table tbody tr:nth-child(even) {
+  background: #f7f9fc;
+}
+
+.service-history-page .service-detail-table tbody tr:hover {
+  background: #edf3fa;
+}
+
+.service-history-page .service-detail-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.service-history-page .service-detail-table tfoot td {
+  padding: 14px 16px;
+  border-top: 2px solid #d7e1ed;
+  background: #eaf0f8;
+  color: #172b4d;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.service-history-page .completed-label {
+  display: inline-block;
+  padding: 5px 10px;
+  border: 1px solid #d4e0ef;
+  border-radius: 15px;
+  background: #eaf0f8;
+  color: #315b8c;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/* TECHNICIAN REMARKS */
+
+.service-history-page .technician-remarks {
+  padding: 18px 20px;
+  border-left: 4px solid #315b8c;
+  border-radius: 9px;
+  background: #edf2f8;
+}
+
+.service-history-page .technician-remarks h3 {
+  margin: 0 0 8px;
+  color: #244b78;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.service-history-page .technician-remarks p {
+  margin: 0;
+  color: #50647e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .service-history-page .vehicle-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .service-history-page {
+    padding: 15px;
+  }
+
+  .service-history-page .service-history-header {
+    padding: 22px;
+  }
+
+  .service-history-page .service-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .service-history-page .service-records-section,
+  .service-history-page .detail-section {
+    padding: 16px;
+  }
+
+  .service-history-page .service-record-top {
+    flex-direction: column;
+  }
+
+  .service-history-page .service-detail-banner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .service-history-page .service-table-section {
+    padding: 12px;
+  }
+
+  .service-history-page .service-detail-table th,
+  .service-history-page .service-detail-table td {
+    padding: 11px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 400px) {
+  .service-history-page .vehicle-info-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,407 @@
+
+.staff-management {
+  width: 100%;
+  padding: 28px;
+  color: #26364d;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page Header */
+.staff-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.staff-page-header h2 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 700;
+  color: #172b4d;
+}
+
+.staff-page-header p,
+.staff-list-header p,
+.staff-modal-header p {
+  margin: 7px 0 0;
+  color: #7b8798;
+  font-size: 13px;
+}
+
+.staff-add-button,
+.staff-save-button {
+  border: none;
+  background: #203b63;
+  color: white;
+  padding: 11px 19px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.staff-add-button:hover,
+.staff-save-button:hover {
+  background: #142b4b;
+}
+
+/* Summary */
+.staff-summary {
+  display: flex;
+  margin-bottom: 22px;
+}
+
+.staff-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 250px;
+  padding: 18px 20px;
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 10px;
+}
+
+.staff-summary-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: #edf2f9;
+  font-size: 21px;
+}
+
+.staff-summary-card span {
+  color: #7b8798;
+  font-size: 12px;
+}
+
+.staff-summary-card h3 {
+  margin: 4px 0 0;
+  font-size: 23px;
+  color: #203b63;
+}
+
+/* Staff List */
+.staff-list-card {
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.staff-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.staff-list-header h3 {
+  margin: 0;
+  font-size: 17px;
+  color: #20334f;
+}
+
+.staff-search {
+  width: 240px;
+  padding: 10px 13px;
+  border: 1px solid #dce3ed;
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+  color: #26364d;
+}
+
+.staff-search:focus,
+.staff-form-group input:focus {
+  border-color: #55759f;
+  box-shadow: 0 0 0 3px rgba(85, 117, 159, 0.1);
+}
+
+.staff-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 850px;
+}
+
+.staff-table th {
+  background: #f5f7fb;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 14px 12px;
+  border-bottom: 1px solid #e8edf4;
+  white-space: nowrap;
+}
+
+.staff-table td {
+  padding: 15px 12px;
+  font-size: 13px;
+  color: #536176;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.staff-table tbody tr:hover {
+  background: #fafbfd;
+}
+
+.staff-name {
+  color: #263b59 !important;
+  font-weight: 600;
+}
+
+/* Role */
+.staff-role {
+  display: inline-block;
+  padding: 5px 12px;
+  background: #edf2f9;
+  color: #294c78;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Action Buttons */
+.staff-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.staff-view-button,
+.staff-edit-button,
+.staff-delete-button {
+  border: none;
+  border-radius: 5px;
+  padding: 7px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.staff-view-button {
+  color: #536176;
+  background: #f0f2f5;
+}
+
+.staff-view-button:hover {
+  background: #e2e7ed;
+}
+
+.staff-edit-button {
+  color: #294c78;
+  background: #edf2f9;
+}
+
+.staff-edit-button:hover {
+  background: #dfe8f4;
+}
+
+.staff-delete-button {
+  color: #a34c4c;
+  background: #f9eeee;
+}
+
+.staff-delete-button:hover {
+  background: #f2dddd;
+}
+
+/* Messages */
+.staff-message {
+  text-align: center;
+  padding: 40px 15px;
+  color: #7b8798;
+  font-size: 13px;
+}
+
+.staff-error {
+  padding: 11px 14px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  background: #fff0f0;
+  color: #a33c3c;
+  font-size: 13px;
+}
+
+/* Modal */
+.staff-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(20, 35, 55, 0.48);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.staff-modal {
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 15px 45px rgba(20, 35, 55, 0.18);
+}
+
+.staff-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.staff-modal-header h3 {
+  margin: 0;
+  color: #203b63;
+  font-size: 19px;
+}
+
+.staff-close-button {
+  border: none;
+  background: transparent;
+  color: #758196;
+  font-size: 27px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+/* Form */
+.staff-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 17px;
+}
+
+.staff-form-group label {
+  font-size: 13px;
+  color: #34445c;
+  font-weight: 600;
+}
+
+.staff-form-group input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #dce3ed;
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+  color: #26364d;
+  background: #ffffff;
+}
+
+.staff-form-group input::placeholder {
+  color: #a3adba;
+}
+
+.staff-form-group small {
+  font-size: 11px;
+  color: #7b8798;
+  line-height: 1.5;
+}
+
+/* Form Actions */
+.staff-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.staff-cancel-button {
+  padding: 10px 17px;
+  border: 1px solid #dce3ed;
+  border-radius: 7px;
+  background: white;
+  color: #59677b;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.staff-save-button:disabled,
+.staff-cancel-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* View Staff Details */
+.staff-details-modal {
+  max-width: 500px;
+}
+
+.staff-detail-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+
+.staff-detail-list > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.staff-detail-list span {
+  color: #7b8798;
+  font-size: 13px;
+}
+
+.staff-detail-list strong {
+  color: #263b59;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .staff-management {
+    padding: 16px;
+  }
+
+  .staff-page-header,
+  .staff-list-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .staff-add-button {
+    width: 100%;
+  }
+
+  .staff-search {
+    width: 100%;
+  }
+
+  .staff-summary-card {
+    width: 100%;
+  }
+
+  .staff-list-card {
+    padding: 15px;
+  }
+
+  .staff-modal {
+    padding: 20px;
+  }
+}
